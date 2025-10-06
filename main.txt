@@ -1,1 +1,2 @@
 Welcome to git practical session
+Version 1 - Added Introduction section
